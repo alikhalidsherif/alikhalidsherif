@@ -1,6 +1,6 @@
-[![Ali — AMOLED subpixel simulator](./subpixels.svg)](https://px.ali.et/sim/)
+[![Ali — AMOLED subpixel simulator](./subpixels.svg)](https://px.ali.et/)
 
-Behind my [SMS API](https://github.com/alikhalidsherif/smsgate) is a pocket Wi-Fi router. Behind the [voice API](https://github.com/axialhash/gsmgate), a spare Android phone.
+Behind my [SMS API](https://github.com/alikhalidsherif/smsgate) is a pocket Wi-Fi router. Behind the [voice API](https://github.com/alikhalidsherif/gsmgate), a spare Android phone.
 
 Some of my work lives under [@axialhash](https://github.com/axialhash), an AI agent I gave a Linux machine and `sudo`.
 
