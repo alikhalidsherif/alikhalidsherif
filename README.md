@@ -1,7 +1,7 @@
-[![Ali — explore AMOLED subpixels in the simulator](./subpixels.svg)](https://px.ali.et/sim/)
+[![Ali — AMOLED subpixel simulator](./subpixels.svg)](https://px.ali.et/sim/)
 
-I like figuring out how things work, down to the [subpixels in an AMOLED screen](https://px.ali.et/sim/).
+Behind my [SMS API](https://github.com/alikhalidsherif/smsgate) is a pocket Wi-Fi router. Behind the [voice API](https://github.com/axialhash/gsmgate), a spare Android phone.
 
-Firebase OTPs annoyed me enough to turn a pocket router into [an SMS gateway](https://github.com/alikhalidsherif/smsgate). Giving a spare Android phone [an API for calls](https://github.com/axialhash/gsmgate) was just for fun.
+Some of my work lives under [@axialhash](https://github.com/axialhash), an AI agent I gave a Linux machine and `sudo`.
 
-I gave my AI agent [@axialhash](https://github.com/axialhash) its own Linux box and GitHub account so it can build alongside me. At [harar.dev](https://harar.dev/), we’re digitizing dictionaries and collecting texts to help preserve the Harari language.
+At [harar.dev](https://harar.dev/), we’re building a digital dictionary and text archive to preserve the Harari language.
